@@ -1,0 +1,1024 @@
+[
+  {
+    "issueNumber": "20261229100010479",
+    "number": 4,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010478",
+    "number": 7,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010477",
+    "number": 9,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010476",
+    "number": 1,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010475",
+    "number": 6,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010474",
+    "number": 7,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010473",
+    "number": 1,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010472",
+    "number": 4,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010471",
+    "number": 3,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010470",
+    "number": 6,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010469",
+    "number": 6,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010468",
+    "number": 0,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Red",
+      "Violet"
+    ],
+    "badgeClass": "badge-red-violet"
+  },
+  {
+    "issueNumber": "20261229100010467",
+    "number": 5,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green",
+      "Violet"
+    ],
+    "badgeClass": "badge-green-violet"
+  },
+  {
+    "issueNumber": "20261229100010466",
+    "number": 9,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010465",
+    "number": 9,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010464",
+    "number": 9,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010463",
+    "number": 5,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green",
+      "Violet"
+    ],
+    "badgeClass": "badge-green-violet"
+  },
+  {
+    "issueNumber": "20261229100010462",
+    "number": 4,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010461",
+    "number": 9,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010460",
+    "number": 5,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green",
+      "Violet"
+    ],
+    "badgeClass": "badge-green-violet"
+  },
+  {
+    "issueNumber": "20261229100010459",
+    "number": 5,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green",
+      "Violet"
+    ],
+    "badgeClass": "badge-green-violet"
+  },
+  {
+    "issueNumber": "20261229100010458",
+    "number": 1,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010457",
+    "number": 0,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Red",
+      "Violet"
+    ],
+    "badgeClass": "badge-red-violet"
+  },
+  {
+    "issueNumber": "20261229100010456",
+    "number": 8,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010455",
+    "number": 7,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010454",
+    "number": 1,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010453",
+    "number": 8,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010452",
+    "number": 3,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010451",
+    "number": 0,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Red",
+      "Violet"
+    ],
+    "badgeClass": "badge-red-violet"
+  },
+  {
+    "issueNumber": "20261229100010450",
+    "number": 8,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010449",
+    "number": 6,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010448",
+    "number": 8,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010447",
+    "number": 3,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010446",
+    "number": 7,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010445",
+    "number": 5,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green",
+      "Violet"
+    ],
+    "badgeClass": "badge-green-violet"
+  },
+  {
+    "issueNumber": "20261229100010444",
+    "number": 3,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010443",
+    "number": 9,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010442",
+    "number": 8,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010441",
+    "number": 9,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010440",
+    "number": 0,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Red",
+      "Violet"
+    ],
+    "badgeClass": "badge-red-violet"
+  },
+  {
+    "issueNumber": "20261229100010439",
+    "number": 7,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010438",
+    "number": 8,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010437",
+    "number": 2,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010436",
+    "number": 0,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Red",
+      "Violet"
+    ],
+    "badgeClass": "badge-red-violet"
+  },
+  {
+    "issueNumber": "20261229100010435",
+    "number": 8,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010434",
+    "number": 3,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010433",
+    "number": 1,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010432",
+    "number": 7,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010431",
+    "number": 0,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Red",
+      "Violet"
+    ],
+    "badgeClass": "badge-red-violet"
+  },
+  {
+    "issueNumber": "20261229100010430",
+    "number": 9,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010429",
+    "number": 6,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010428",
+    "number": 5,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green",
+      "Violet"
+    ],
+    "badgeClass": "badge-green-violet"
+  },
+  {
+    "issueNumber": "20261229100010427",
+    "number": 0,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Red",
+      "Violet"
+    ],
+    "badgeClass": "badge-red-violet"
+  },
+  {
+    "issueNumber": "20261229100010426",
+    "number": 0,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Red",
+      "Violet"
+    ],
+    "badgeClass": "badge-red-violet"
+  },
+  {
+    "issueNumber": "20261229100010425",
+    "number": 9,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010424",
+    "number": 0,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Red",
+      "Violet"
+    ],
+    "badgeClass": "badge-red-violet"
+  },
+  {
+    "issueNumber": "20261229100010423",
+    "number": 5,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green",
+      "Violet"
+    ],
+    "badgeClass": "badge-green-violet"
+  },
+  {
+    "issueNumber": "20261229100010422",
+    "number": 6,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010421",
+    "number": 2,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010420",
+    "number": 2,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010419",
+    "number": 3,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010418",
+    "number": 6,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010417",
+    "number": 3,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010416",
+    "number": 8,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010415",
+    "number": 4,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010414",
+    "number": 9,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010413",
+    "number": 7,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010412",
+    "number": 8,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010411",
+    "number": 2,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010410",
+    "number": 9,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010409",
+    "number": 7,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010408",
+    "number": 2,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010407",
+    "number": 6,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010406",
+    "number": 3,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010405",
+    "number": 4,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010404",
+    "number": 7,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010403",
+    "number": 2,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010402",
+    "number": 9,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010401",
+    "number": 8,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010400",
+    "number": 6,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010399",
+    "number": 5,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green",
+      "Violet"
+    ],
+    "badgeClass": "badge-green-violet"
+  },
+  {
+    "issueNumber": "20261229100010398",
+    "number": 0,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Red",
+      "Violet"
+    ],
+    "badgeClass": "badge-red-violet"
+  },
+  {
+    "issueNumber": "20261229100010397",
+    "number": 3,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010396",
+    "number": 5,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green",
+      "Violet"
+    ],
+    "badgeClass": "badge-green-violet"
+  },
+  {
+    "issueNumber": "20261229100010395",
+    "number": 7,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010394",
+    "number": 5,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green",
+      "Violet"
+    ],
+    "badgeClass": "badge-green-violet"
+  },
+  {
+    "issueNumber": "20261229100010393",
+    "number": 6,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010392",
+    "number": 4,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010391",
+    "number": 6,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010390",
+    "number": 1,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010389",
+    "number": 5,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green",
+      "Violet"
+    ],
+    "badgeClass": "badge-green-violet"
+  },
+  {
+    "issueNumber": "20261229100010388",
+    "number": 6,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010387",
+    "number": 8,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010386",
+    "number": 7,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010385",
+    "number": 1,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010384",
+    "number": 0,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Red",
+      "Violet"
+    ],
+    "badgeClass": "badge-red-violet"
+  },
+  {
+    "issueNumber": "20261229100010383",
+    "number": 8,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010382",
+    "number": 4,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Red"
+    ],
+    "badgeClass": "badge-red"
+  },
+  {
+    "issueNumber": "20261229100010381",
+    "number": 7,
+    "size": "Big",
+    "isBig": true,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  },
+  {
+    "issueNumber": "20261229100010380",
+    "number": 3,
+    "size": "Small",
+    "isBig": false,
+    "colors": [
+      "Green"
+    ],
+    "badgeClass": "badge-green"
+  }
+]
